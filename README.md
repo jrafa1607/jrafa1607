@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=9B6BFF&center=true&vCenter=true&width=700&lines=DataSecOps+Specialist;Cloud%2C+Data+%26+AI+Security+Architect;Ph.D.+in+Informatics+and+Knowledge+Management;Professor+and+Researcher+in+AI+and+Security" alt="Typing SVG">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=9B6BFF&center=true&vCenter=true&width=700&lines=DataSecOps+Specialist;Cloud%2C+Data+%26+AI+Security+Engineer;Ph.D.+in+Informatics+and+Knowledge+Management;Professor+and+Researcher+in+AI+and+Security" alt="Typing SVG">
 </p>
 
 <p align="center">
@@ -19,7 +19,7 @@
 
 ## 👨🏻‍💻 About me
 
-DataSecOps Specialist and cloud, data and AI security architect, with more than 6 years of experience in multicloud environments (AWS, Azure, GCP, Huawei Cloud and OCI) at large telecommunications and healthcare companies. I have worked on projects in DevSecOps, IaC, IAM, Zero Trust, security posture (CNAPP, CSPM and DSPM), CTI, OSINT, risk and compliance (ISO 27001, NIST, CIS, LGPD and TPRM), fraud prevention and data security (privacy, data science and engineering, artificial intelligence, AI security, and LLM, agent and RAG security). I have worked in multidisciplinary teams (CCoE, Operations, Infrastructure and Engineering) and, currently as a DataSecOps Specialist, I build solutions for business, architecture, engineering, fraud prevention, and defensive and offensive security teams (Blue Team and Red Team).
+DataSecOps Specialist and cloud, data and AI security engineer, with more than 6 years of experience in multicloud environments (AWS, Azure, GCP, Huawei Cloud and OCI) at large telecommunications and healthcare companies. I have worked on projects in DevSecOps, IaC, IAM, Zero Trust, security posture (CNAPP, CSPM and DSPM), CTI, OSINT, risk and compliance (ISO 27001, NIST, CIS, LGPD and TPRM), fraud prevention and data security (privacy, data science and engineering, artificial intelligence, AI security, and LLM, agent and RAG security). I have worked in multidisciplinary teams (CCoE, Operations, Infrastructure and Engineering) and, currently as a DataSecOps Specialist, I build solutions for business, architecture, engineering, fraud prevention, and defensive and offensive security teams (Blue Team and Red Team).
 
 PhD and MSc in Informatics and Knowledge Management from UNINOVE, with an MBA in Digital Forensics and an MBIS in Information Security. In my PhD, I researched computational techniques applied to digital forensics to detect evidence of child sexual abuse material in digital images. In my master's degree, I developed an OSINT approach using artificial neural networks and natural language processing for the automated execution of Google Dorks.
 
